@@ -15,3 +15,8 @@ Account $20,000.00 (+0.00%) vs VTI $20,000.00 (+0.00%) | invested 93.0%
 
 ## 2026-11-27 PM
 Market closed (early 1:00 PM ET close; run fired after close). No trades. Mark-to-market at 1:00 PM EST closes (stockanalysis.com): Account $20,149.19 (+0.75%) vs VTI $20,234.21 (+1.17%)
+
+## 2026-11-30 AM
+Prices stockanalysis.com ~10:04 AM EST (live, delayed). No trades. Invested 93.1% (>=90%). GOOGL +4.6% since entry (24.7% of account, under the 25% buy-time cap); thesis intact, let it run.
+
+Account $20,305.22 (+1.53%) vs VTI $20,324.29 (+1.62%) | invested 93.1%

@@ -10,64 +10,64 @@
       "side": "long",
       "shares": 6.118204,
       "entry_price": 490.34,
-      "current_price": 490.34,
-      "market_value": 3000.0
+      "current_price": 492.94,
+      "market_value": 3015.91
     },
     {
       "ticker": "GOOGL",
       "side": "long",
       "shares": 11.082379,
       "entry_price": 270.7,
-      "current_price": 270.7,
-      "market_value": 3000.0
+      "current_price": 283.19,
+      "market_value": 3138.42
     },
     {
       "ticker": "V",
       "side": "long",
       "shares": 5.835123,
       "entry_price": 428.44,
-      "current_price": 428.44,
-      "market_value": 2500.0
+      "current_price": 427.43,
+      "market_value": 2494.11
     },
     {
       "ticker": "COST",
       "side": "long",
       "shares": 2.280481,
       "entry_price": 1096.26,
-      "current_price": 1096.26,
-      "market_value": 2500.0
+      "current_price": 1086.56,
+      "market_value": 2477.88
     },
     {
       "ticker": "LLY",
       "side": "long",
       "shares": 1.806058,
       "entry_price": 1384.23,
-      "current_price": 1384.23,
-      "market_value": 2500.0
+      "current_price": 1395.09,
+      "market_value": 2519.61
     },
     {
       "ticker": "VXUS",
       "side": "long",
       "shares": 38.022814,
       "entry_price": 78.9,
-      "current_price": 78.9,
-      "market_value": 3000.0
+      "current_price": 80.0,
+      "market_value": 3041.83
     },
     {
       "ticker": "VTI",
       "side": "long",
       "shares": 7.037496,
       "entry_price": 355.24,
-      "current_price": 355.24,
-      "market_value": 2500.0
+      "current_price": 361.0,
+      "market_value": 2540.54
     }
   ],
-  "total_value": 20000.0,
-  "invested_pct": 95.0,
+  "total_value": 20228.3,
+  "invested_pct": 95.1,
   "cumulative_fees": 0.0,
   "benchmark_vti_start_price": 355.24,
   "benchmark_vti_shares": 56.299966220020266,
-  "benchmark_vti_value": 20000.0,
-  "last_updated": "2026-11-27 15:10 UTC",
+  "benchmark_vti_value": 20324.29,
+  "last_updated": "2026-11-30 15:10 UTC",
   "finished": false
 }
