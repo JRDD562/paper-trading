@@ -27,3 +27,8 @@ Account $20,228.30 (+1.14%) vs VTI $20,324.29 (+1.62%) | invested 95.1%
 Prices stockanalysis.com ~3:34 PM EST (live, up to 15 min delayed). No trades; low turnover by design; theses unchanged.
 
 Account $20,352.01 (+1.76%) vs VTI $20,380.59 (+1.90%) | invested 95.1%
+
+## 2026-12-01 AM
+Prices stockanalysis.com ~10:04 AM EST (live, delayed). No trades; theses intact, 90% rule satisfied.
+
+Account $20,365.84 (+1.83%) vs VTI $20,438.01 (+2.19%) | invested 95.1%
