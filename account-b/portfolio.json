@@ -10,48 +10,48 @@
       "side": "long",
       "shares": 17.731806,
       "entry_price": 270.7,
-      "current_price": 284.25,
-      "market_value": 5040.27
+      "current_price": 289.36,
+      "market_value": 5130.88
     },
     {
       "ticker": "MSFT",
       "side": "long",
       "shares": 9.789126,
       "entry_price": 490.34,
-      "current_price": 447.21,
-      "market_value": 4377.8
+      "current_price": 456.35,
+      "market_value": 4467.27
     },
     {
       "ticker": "V",
       "side": "long",
       "shares": 7.002147,
       "entry_price": 428.44,
-      "current_price": 430.59,
-      "market_value": 3015.05
+      "current_price": 436.74,
+      "market_value": 3058.12
     },
     {
       "ticker": "VXUS",
       "side": "long",
       "shares": 38.022814,
       "entry_price": 78.9,
-      "current_price": 80.42,
-      "market_value": 3057.79
+      "current_price": 80.15,
+      "market_value": 3047.53
     },
     {
       "ticker": "LLY",
       "side": "long",
       "shares": 2.16727,
       "entry_price": 1384.23,
-      "current_price": 1422.1,
-      "market_value": 3082.07
+      "current_price": 1421.19,
+      "market_value": 3080.1
     }
   ],
-  "total_value": 19972.98,
-  "invested_pct": 93.0,
+  "total_value": 20183.9,
+  "invested_pct": 93.1,
   "cumulative_fees": 0.0,
   "benchmark_vti_start_price": 355.24,
   "benchmark_vti_shares": 56.299966220020266,
-  "benchmark_vti_value": 20219.01,
-  "last_updated": "2026-12-04 20:40 UTC",
+  "benchmark_vti_value": 20141.31,
+  "last_updated": "2026-12-07 15:10 UTC",
   "finished": false
 }
