@@ -113,4 +113,9 @@ Account $20,000.00 (+0.00%) vs VTI $19,646.44 (-1.77%)
 ## 2026-12-14 AM
 Prices stockanalysis.com ~10:03 AM EST (live, delayed). No trades; no clear overreaction, theses intact.
 
-Account ${d['total_value']:,.2f} ({r:+.2f}%) vs VTI ${v:,.2f} ({vr:+.2f}%)
+Account $20,000.00 (+0.00%) vs VTI $19,479.23 (-2.60%)
+
+## 2026-12-14 PM
+Prices stockanalysis.com ~3:33 PM EST (live, delayed). No trades; market-wide dip (VTI -0.69%, MSFT -2.5%), no clear overreaction; theses intact.
+
+Account $20,000.00 (+0.00%) vs VTI $19,479.23 (-2.60%)
