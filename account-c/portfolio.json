@@ -10,64 +10,64 @@
       "side": "long",
       "shares": 6.118204,
       "entry_price": 490.34,
-      "current_price": 424.25,
-      "market_value": 2595.65
+      "current_price": 420.43,
+      "market_value": 2572.28
     },
     {
       "ticker": "GOOGL",
       "side": "long",
       "shares": 11.082379,
       "entry_price": 270.7,
-      "current_price": 263.63,
-      "market_value": 2921.65
+      "current_price": 260.71,
+      "market_value": 2889.29
     },
     {
       "ticker": "V",
       "side": "long",
       "shares": 5.835123,
       "entry_price": 428.44,
-      "current_price": 418.16,
-      "market_value": 2440.02
+      "current_price": 414.48,
+      "market_value": 2418.54
     },
     {
       "ticker": "COST",
       "side": "long",
       "shares": 2.280481,
       "entry_price": 1096.26,
-      "current_price": 1019.57,
-      "market_value": 2325.11
+      "current_price": 1001.28,
+      "market_value": 2283.4
     },
     {
       "ticker": "LLY",
       "side": "long",
       "shares": 1.806058,
       "entry_price": 1384.23,
-      "current_price": 1352.32,
-      "market_value": 2442.37
+      "current_price": 1333.33,
+      "market_value": 2408.07
     },
     {
       "ticker": "VXUS",
       "side": "long",
       "shares": 38.022814,
       "entry_price": 78.9,
-      "current_price": 76.84,
-      "market_value": 2921.67
+      "current_price": 76.38,
+      "market_value": 2904.18
     },
     {
       "ticker": "VTI",
       "side": "long",
       "shares": 7.037496,
       "entry_price": 355.24,
-      "current_price": 342.11,
-      "market_value": 2407.6
+      "current_price": 340.66,
+      "market_value": 2397.39
     }
   ],
-  "total_value": 19054.07,
-  "invested_pct": 94.8,
+  "total_value": 18873.15,
+  "invested_pct": 94.7,
   "cumulative_fees": 0.0,
   "benchmark_vti_start_price": 355.24,
   "benchmark_vti_shares": 56.299966220020266,
-  "benchmark_vti_value": 19260.78,
-  "last_updated": "2026-12-15 20:35 UTC",
+  "benchmark_vti_value": 19179.15,
+  "last_updated": "2026-12-16 15:05 UTC",
   "finished": false
 }
