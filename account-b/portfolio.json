@@ -3,55 +3,55 @@
   "name": "Fully invested",
   "start_date": "2026-11-27",
   "starting_cash": 20000,
-  "cash": 1400.0,
+  "cash": 1458.14,
   "positions": [
     {
       "ticker": "GOOGL",
       "side": "long",
       "shares": 17.731806,
       "entry_price": 270.7,
-      "current_price": 282.91,
-      "market_value": 5016.51
+      "current_price": 293.08,
+      "market_value": 5196.84
     },
     {
       "ticker": "MSFT",
       "side": "long",
       "shares": 9.789126,
       "entry_price": 490.34,
-      "current_price": 453.11,
-      "market_value": 4435.55
+      "current_price": 462.05,
+      "market_value": 4523.07
     },
     {
       "ticker": "V",
       "side": "long",
       "shares": 7.002147,
       "entry_price": 428.44,
-      "current_price": 428.93,
-      "market_value": 3003.43
+      "current_price": 430.14,
+      "market_value": 3011.9
     },
     {
       "ticker": "VXUS",
       "side": "long",
       "shares": 38.022814,
       "entry_price": 78.9,
-      "current_price": 77.11,
-      "market_value": 2931.94
+      "current_price": 77.17,
+      "market_value": 2934.22
     },
     {
       "ticker": "LLY",
       "side": "long",
       "shares": 2.16727,
       "entry_price": 1384.23,
-      "current_price": 1315.59,
-      "market_value": 2851.24
+      "current_price": 1298.0,
+      "market_value": 2813.12
     }
   ],
-  "total_value": 19638.67,
-  "invested_pct": 92.9,
+  "total_value": 19937.29,
+  "invested_pct": 92.7,
   "cumulative_fees": 0.0,
   "benchmark_vti_start_price": 355.24,
   "benchmark_vti_shares": 56.299966220020266,
-  "benchmark_vti_value": 20251.1,
-  "last_updated": "2026-12-18 20:35 UTC",
+  "benchmark_vti_value": 20310.21,
+  "last_updated": "2026-12-21 15:05 UTC",
   "finished": false
 }

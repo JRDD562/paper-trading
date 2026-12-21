@@ -3,71 +3,71 @@
   "name": "Five-year",
   "start_date": "2026-11-27",
   "starting_cash": 20000,
-  "cash": 1000.0,
+  "cash": 1058.14,
   "positions": [
     {
       "ticker": "MSFT",
       "side": "long",
       "shares": 6.118204,
       "entry_price": 490.34,
-      "current_price": 453.11,
-      "market_value": 2772.22
+      "current_price": 462.05,
+      "market_value": 2826.92
     },
     {
       "ticker": "GOOGL",
       "side": "long",
       "shares": 11.082379,
       "entry_price": 270.7,
-      "current_price": 282.91,
-      "market_value": 3135.32
+      "current_price": 293.08,
+      "market_value": 3248.02
     },
     {
       "ticker": "V",
       "side": "long",
       "shares": 5.835123,
       "entry_price": 428.44,
-      "current_price": 428.93,
-      "market_value": 2502.86
+      "current_price": 430.14,
+      "market_value": 2509.92
     },
     {
       "ticker": "COST",
       "side": "long",
       "shares": 2.280481,
       "entry_price": 1096.26,
-      "current_price": 1037.22,
-      "market_value": 2365.36
+      "current_price": 1032.5,
+      "market_value": 2354.6
     },
     {
       "ticker": "LLY",
       "side": "long",
       "shares": 1.806058,
       "entry_price": 1384.23,
-      "current_price": 1315.59,
-      "market_value": 2376.03
+      "current_price": 1298.0,
+      "market_value": 2344.26
     },
     {
       "ticker": "VXUS",
       "side": "long",
       "shares": 38.022814,
       "entry_price": 78.9,
-      "current_price": 77.11,
-      "market_value": 2931.94
+      "current_price": 77.17,
+      "market_value": 2934.22
     },
     {
       "ticker": "VTI",
       "side": "long",
       "shares": 7.037496,
       "entry_price": 355.24,
-      "current_price": 359.7,
-      "market_value": 2531.39
+      "current_price": 360.75,
+      "market_value": 2538.78
     }
   ],
-  "total_value": 19615.12,
-  "invested_pct": 94.9,
+  "total_value": 19814.86,
+  "invested_pct": 94.7,
   "cumulative_fees": 0.0,
   "benchmark_vti_start_price": 355.24,
   "benchmark_vti_shares": 56.299966220020266,
-  "benchmark_vti_value": 20251.1,
-  "last_updated": "2026-12-18 20:35 UTC",
+  "benchmark_vti_value": 20310.21,
+  "last_updated": "2026-12-21 15:05 UTC",
   "finished": false
 }
