@@ -10,64 +10,64 @@
       "side": "long",
       "shares": 6.118204,
       "entry_price": 490.34,
-      "current_price": 458.77,
-      "market_value": 2806.85
+      "current_price": 463.19,
+      "market_value": 2833.89
     },
     {
       "ticker": "GOOGL",
       "side": "long",
       "shares": 11.082379,
       "entry_price": 270.7,
-      "current_price": 288.64,
-      "market_value": 3198.82
+      "current_price": 292.11,
+      "market_value": 3237.27
     },
     {
       "ticker": "V",
       "side": "long",
       "shares": 5.835123,
       "entry_price": 428.44,
-      "current_price": 440.61,
-      "market_value": 2571.01
+      "current_price": 446.25,
+      "market_value": 2603.92
     },
     {
       "ticker": "COST",
       "side": "long",
       "shares": 2.280481,
       "entry_price": 1096.26,
-      "current_price": 1046.7,
-      "market_value": 2386.98
+      "current_price": 1050.45,
+      "market_value": 2395.53
     },
     {
       "ticker": "LLY",
       "side": "long",
       "shares": 1.806058,
       "entry_price": 1384.23,
-      "current_price": 1329.17,
-      "market_value": 2400.56
+      "current_price": 1342.46,
+      "market_value": 2424.56
     },
     {
       "ticker": "VXUS",
       "side": "long",
       "shares": 38.022814,
       "entry_price": 78.9,
-      "current_price": 77.85,
-      "market_value": 2960.08
+      "current_price": 78.45,
+      "market_value": 2982.89
     },
     {
       "ticker": "VTI",
       "side": "long",
       "shares": 7.037496,
       "entry_price": 355.24,
-      "current_price": 361.39,
-      "market_value": 2543.28
+      "current_price": 364.38,
+      "market_value": 2564.32
     }
   ],
-  "total_value": 19925.72,
+  "total_value": 20100.52,
   "invested_pct": 94.7,
   "cumulative_fees": 0.0,
   "benchmark_vti_start_price": 355.24,
   "benchmark_vti_shares": 56.299966220020266,
-  "benchmark_vti_value": 20346.24,
-  "last_updated": "2026-12-23 20:35 UTC",
+  "benchmark_vti_value": 20514.58,
+  "last_updated": "2026-12-24 15:05 UTC",
   "finished": false
 }
