@@ -203,3 +203,6 @@ Account $20,189.08 (+0.95%) vs VTI $20,514.58 (+2.57%) | invested 92.8%
 
 ## 2026-12-24 PM
 Market closed (early 1:00 PM ET close on Christmas Eve; run at ~3:30 PM ET). No trades, no price updates.
+
+## 2026-12-25 AM
+Market closed (Christmas Day). No trades, no changes.
