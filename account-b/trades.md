@@ -219,3 +219,12 @@ Account $20,099.52 (+0.50%) vs VTI $20,420.56 (+2.10%) | invested 92.7%
 Prices stockanalysis.com ~3:33 PM EST (live, delayed). No trades; no clear overreaction/thesis break; invested >=90%.
 
 Account $20,179.26 (+0.90%) vs VTI $20,494.88 (+2.47%) | invested 92.8%
+
+## FINAL (game ended 2026-12-28 close)
+Valued at 2026-12-28 closing prices (stockanalysis.com previous-close figures read 2026-12-29). Fees: $0.00. Invested 92.8%.
+
+**Final: Account $20,160.86 (+0.80%) vs VTI $20,492.62 (+2.46%)** — underperformed VTI by 1.66 pts.
+
+- Best position: GOOGL (+7.2% from entry $270.70 to $290.16). Then V (+4.3%).
+- Worst position: MSFT (-5.4%, $490.34 to $463.73). LLY -2.7%, VXUS -1.0%.
+- What worked / didn't: GOOGL and V gains were offset by MSFT's slide and LLY's dip; the mix (concentrated single stocks, some cash buffer) lagged the broad market, which rose steadily. Holding the 90% invested rule was met throughout.

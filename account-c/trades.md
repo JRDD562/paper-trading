@@ -221,3 +221,11 @@ Account $20,032.61 (+0.16%) vs VTI $20,420.56 (+2.10%) | invested 94.7%
 Prices stockanalysis.com ~3:33 PM EST (live, delayed). No trades; no clear overreaction/thesis break; invested >=90%.
 
 Account $20,101.50 (+0.51%) vs VTI $20,494.88 (+2.47%) | invested 94.7%
+
+## FINAL (game ended 2026-12-28 close)
+Valued at 2026-12-28 closing prices (stockanalysis.com previous-close figures read 2026-12-29). Fees: $0.00. Invested 94.7%.
+
+**Final: Account $20,084.22 (+0.42%) vs VTI $20,492.62 (+2.46%)** — underperformed VTI by 2.04 pts. (Built for a 5-year horizon; 1 month is only an early read.)
+
+- Best position: GOOGL +7.2%; V +4.3%; VTI +2.5%. Worst: MSFT -5.4%, COST -3.9%, LLY -2.7%, VXUS -1.0%.
+- Thesis status: MSFT (cloud/AI moat) intact, pullback is price not fundamentals; GOOGL (search+cloud at a discount) intact, re-rating under way; V (payments network) intact; COST (membership model) intact, valuation still rich; LLY (GLP-1 leader) intact, watch pricing; VXUS (international diversifier) intact; VTI (core) intact. No thesis broken; no trades after the initial build.

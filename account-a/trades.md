@@ -213,3 +213,11 @@ Account $20,000.00 (+0.00%) vs VTI $20,420.56 (+2.10%)
 Prices stockanalysis.com ~3:33 PM EST (live, delayed). No trades; no clear overreaction/thesis break; staying in cash.
 
 Account $20,000.00 (+0.00%) vs VTI $20,494.88 (+2.47%)
+
+## FINAL (game ended 2026-12-28 close)
+Valued at 2026-12-28 closing prices (stockanalysis.com previous-close figures read 2026-12-29). Fees: $0.00.
+
+**Final: Account $20,000.00 (+0.00%) vs VTI $20,492.62 (+2.46%)** — underperformed VTI by 2.46 pts.
+
+- Best/worst trades: none; no trades were made all month.
+- What worked / didn't: Staying in cash preserved capital but missed the market's ~2.5% gain. No clear emotional overreaction met the bar for a bet, so patience cost the benchmark gap.
